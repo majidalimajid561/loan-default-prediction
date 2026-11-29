@@ -13,7 +13,7 @@ def home():
 app.add_middleware(CORSMiddleware,
                    allow_headers=['*'],
                    allow_methods=['*'],
-                   allow_origins=["http://127.0.0.1:5500","http://localhost:5500","https://loan-default-prediction-frontend-tau.vercel.app/"])
+                   allow_origins=["http://127.0.0.1:5500","http://localhost:5500","https://loan-default-prediction-frontend-tau.vercel.app"])
 
 
 @app.post('/prediction')
