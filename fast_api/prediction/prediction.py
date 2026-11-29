@@ -1,14 +1,17 @@
 import joblib 
 import pandas as pd
+from pathlib import Path
 
+BASE_DIR = Path(__file__).resolve().parent.parent   # fast_api/
+MODEL_PATH = BASE_DIR / "models" / "rf_model.pkl"
 
 model=None
 try:
-    model=joblib.load('../models/rf_model.pkl')
+    model=joblib.load(MODEL_PATH)
     model_version='1.0.0'
     print("Model  loaded")
 except Exception as e:
-    raise FileNotFoundError(f"The file at ../../models/rf_model.pkl")
+    raise FileNotFoundError(f"{MODEL_PATH}")
 
 
 def prediction(input):
