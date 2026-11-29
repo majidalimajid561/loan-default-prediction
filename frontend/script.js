@@ -3,7 +3,7 @@
    ========================================================= */
 
 // ---- CONFIG: change this if your API runs somewhere else ----
-const API_URL = "http://127.0.0.1:8000/prediction";
+const API_URL = "https://loan-default-prediction-tan.vercel.app/prediction";
 const THRESHOLD = 0.4;          // must match the backend (prob >= 0.40 => default)
 const REQUEST_TIMEOUT_MS = 15000;
 const HISTORY_KEY = "risklens_history";

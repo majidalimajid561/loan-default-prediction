@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from pydantic_model.loan_class import loan_application 
-from prediction.prediction import prediction, model_version
+from prediction.prediction import prediction , model_version
 from fastapi.middleware.cors import CORSMiddleware
 
 app =FastAPI()
@@ -13,8 +13,7 @@ def home():
 app.add_middleware(CORSMiddleware,
                    allow_headers=['*'],
                    allow_methods=['*'],
-                   allow_origins=['*'],
-                   )
+                   allow_origins="https://your-frontend.vercel.app",)
 
 
 @app.post('/prediction')
